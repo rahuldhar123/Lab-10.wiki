@@ -47,5 +47,15 @@ our local repository using command: $ Heroku git: remote -a app-name.
 
 •	We can directly deploy the code through GitHub by providing the repository name.
 
+Output:
+
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-10/master/Output%20Screenshots/Heroku%20push.png)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-10/master/Output%20Screenshots/Heroku%20push2.png)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-10/master/Output%20Screenshots/Heroku%20deploy.png)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-10/master/Output%20Screenshots/Application.png)
+
 
 
